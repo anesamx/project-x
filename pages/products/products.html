@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "firebase/app": "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js",
+          "firebase/firestore": "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js"
+        }
+      }
+    </script>
+</head>
+<body>
+    <h1>Product Form</h1>
+
+    <form id="productForm">
+        <div>
+            <label for="name">Product Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+            <label for="description">Description:</label>
+            <textarea id="description" name="description" required></textarea>
+        </div>
+        <div>
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" step="0.01" required>
+        </div>
+        <div>
+            <label for="imageUrl">Image URL:</label>
+            <input type="url" id="imageUrl" name="imageUrl">
+        </div>
+        <div>
+            <label for="stock">Stock Quantity:</label>
+            <input type="number" id="stock" name="stock" required>
+        </div>
+        <button type="submit">Add Product</button>
+    </form>
+
+    <p><a href="../../index.html">Back to Home</a></p>
+    <script type="module" src="../../js/products/products.js" defer></script>
+
+</body>
+</html>
